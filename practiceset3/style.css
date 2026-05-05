@@ -1,0 +1,22 @@
+*{
+    padding: 0;
+    margin: 0;
+    color: rgb(74, 220, 161);
+ }
+
+ #navbar{
+    height: 60px;
+    background-color: #0f1111;
+ }
+ button{
+   background-color: rgb(221, 214, 10);
+
+ }
+
+ #logo{
+   color: rgb(233, 8, 173);
+   font-size: 25px;
+ }
+a{
+   margin-right: 150px;
+ }
